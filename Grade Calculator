@@ -1,0 +1,25 @@
+# Take a percentage score from user
+# Return the grade:
+# 90-100: A
+# 80-89: B
+# 70-79: C
+# 60-69: D
+# Below 60: F
+# Use if...else statements
+try:
+    Score = int(input("Enter your Precentage score : "))
+    if Score < 0 or Score > 100:
+        print("Please enter a valid score between (0 - 100)")
+    else:
+        if Score >= 90:
+            print("Congratulation you got 'A' Grade")
+        elif Score >= 80:
+            print("Congratulation you got 'B' Grade")
+        elif Score >= 70:
+            print("Congratulation you got 'C' Grade")
+        elif Score >= 60:
+            print("Congratulation you got 'D' Grade")
+        elif Score < 60:
+            print("Your Got a 'F' Grade")
+except:
+    print("Enter a valid score in number")
