@@ -1,0 +1,48 @@
+# Created a calculator that can:
+# - Add, Subtract, Multiply, Divide two numbers
+# - Use match statement for operation selection
+# - Handle division by zero error
+
+def add(a,b):
+    return(a + b)
+
+def substract(a,b):
+    return(a - b)
+
+def multiply(a,b):
+    return(a * b)
+
+def divide(a,b):
+    return(a / b)
+try:
+    while True:
+        print("\nMenu")
+        print("1. Addition")
+        print("2. Substract")
+        print("3. Multiply")
+        print("4. Divide")
+        print("5. Exit")
+
+        input_number = int(input("Enter you choice : "))
+
+        if input_number == 5:
+            print("Exiting...")
+            break
+        A = float(input("Enter 1st Number: "))
+        B = float(input("Enter 2nd Number: "))
+        if input_number == 1:
+            print("Result: " , add(A,B))
+        elif input_number == 2:
+            print("Result: " , substract(A,B))
+        elif input_number == 3:
+            print("Result: " , multiply(A,B))
+        elif input_number == 4:
+            if B != 0:
+               print("Result: " , divide(A,B))
+            else:
+                print("Zero can't be divisible")
+        else:
+            print("Enter the valid choice")
+except:
+    print("Please enter a Integer or Float value")
+        
